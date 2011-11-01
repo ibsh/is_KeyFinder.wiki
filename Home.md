@@ -1,4 +1,4 @@
-# FAQ:
+# FAQ
 
 ## Why doesn't KeyFinder write to my files during analysis?
 This is by design. ibsh doesn't like computers to assume they know best. Once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
