@@ -11,6 +11,9 @@ Because your mp4 files don't support the Key tag, at least according to TagLib's
 
 ## Why does the Windows version crash on opening?
 Because it's brand new and Ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some of these libraries:
-* **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010. You should be able to download that from Windows update or Microsoft's website. (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725))
-* **Missing mingw10.dll**: Extract [this archive](http://www.dll-files.com/dllindex/dll-files.shtml?mingwm10) into the KeyFinder folder (Credit to [Br4M](http://www.djtechtools.com/forum/showpost.php?p=370994&postcount=6))
-* **Missing libgcc_s_dw2-1.dll**: Put [this file](http://pt.sourceforge.jp/projects/sfnet_openmarias/downloads/libgcc_s_dw2-1.dll/) in the KeyFinder folder (Credit to [Br4M](http://www.djtechtools.com/forum/showpost.php?p=370994&postcount=6))
+
+* **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010. You should be able to download that from Windows update or Microsoft's website (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
+
+* **Missing mingw10.dll**: Extract [this archive](http://www.dll-files.com/dllindex/dll-files.shtml?mingwm10) into the KeyFinder folder (Credit to [Br4M](http://www.djtechtools.com/forum/showpost.php?p=370994&postcount=6)).
+
+* **Missing libgcc_s_dw2-1.dll**: Put [this file](http://pt.sourceforge.jp/projects/sfnet_openmarias/downloads/libgcc_s_dw2-1.dll/) in the KeyFinder folder (Credit to [Br4M](http://www.djtechtools.com/forum/showpost.php?p=370994&postcount=6)).
