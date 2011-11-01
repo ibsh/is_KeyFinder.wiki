@@ -1,7 +1,7 @@
 # FAQ:
 
 ## Why doesn't KeyFinder write to my files during analysis?
-This is by design. Ibsh doesn't like computers to assume they know best. Once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
+This is by design. ibsh doesn't like computers to assume they know best. Once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
 
 ## Why doesn't KeyFinder use the [Camelot codes](http://www.harmonic-mixing.com/Images/camelotHarmonicMixing.jpg)?
 Because they're the intellectual property of Mixed In Key. KeyFinder allows you to specify custom codes in the Preferences pane.
@@ -10,7 +10,7 @@ Because they're the intellectual property of Mixed In Key. KeyFinder allows you 
 Because your mp4 files don't support the Key tag, at least according to TagLib's API. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user).
 
 ## Why does the Windows version crash on opening?
-Because it's brand new and Ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some of these libraries:
+Because it's brand new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some of these libraries:
 
 * **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010. You should be able to download that from Windows update or Microsoft's website (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
 
