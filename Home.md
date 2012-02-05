@@ -11,9 +11,9 @@ Because they're the intellectual property of Mixed In Key. KeyFinder allows you 
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
 
 ## Why does the Windows version crash on opening?
-Because it's quite new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some of these libraries:
+Because it's quite new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some important libraries:
 
-* **Missing MSVCR100.dll**: It may just be the one file missing, so try downloading the zip file from [here](http://www.dll-files.com/dllindex/dll-files.shtml?msvcr100) and extracting into the KeyFinder folder (credit to [Djstylez23](http://serato.com/forum/discussion/526065#5896117)). Alternatively, you're missing run-times for Microsoft Visual C++ 2010, which you should be able to download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
+* **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010, which you should be able to download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
 
 ## Can I use KeyFinder on the command line?
 Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
