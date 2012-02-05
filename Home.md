@@ -10,8 +10,8 @@ Because they're the intellectual property of Mixed In Key. KeyFinder allows you 
 ## Why won't KeyFinder write to the Key tag in my MP4 files?
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
 
-## Why does the Windows version crash on opening?
-Because it's quite new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! You may be missing some important libraries:
+## Why does the Windows version crash?
+Because it's quite new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! In particular, contact me with detailed bug reports telling me how to recreate any issues. You may be missing some important libraries:
 
 * **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010, which you should be able to download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
 
