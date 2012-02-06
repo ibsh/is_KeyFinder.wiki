@@ -17,5 +17,7 @@ Because it's quite new and ibsh isn't sure what he's doing yet. It will get bett
 
 ## Can I use KeyFinder on the command line?
 Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
+
 Don't forget that the Mac binary is buried in the .app bundle, so your command line will look something like:
+
 ./KeyFinder.app/Contents/MacOS/KeyFinder -f ~/Music/my_track.mp3 [-w]
