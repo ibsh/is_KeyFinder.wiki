@@ -7,7 +7,7 @@ Alternatively, once you've run a batch job, select all the files you want to wri
 ## Why doesn't KeyFinder use the [Camelot codes](http://www.harmonic-mixing.com/Images/camelotHarmonicMixing.jpg)?
 Because they're the intellectual property of Mixed In Key. KeyFinder allows you to specify custom codes in the Preferences pane.
 
-## Why won't KeyFinder write to the Key tag in my MP4 files?
+## Why won't KeyFinder write to the Key tag in my MP4 files (or "why does the Key Tag column say 'N/A'")?
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
 
 ## Why does the Windows version crash?
