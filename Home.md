@@ -1,7 +1,7 @@
 # FAQ
 
 ## Why doesn't KeyFinder write to my files during analysis?
-If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.1.9) and check the relevant box.
+If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.9) and check the relevant box.
 Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
 
 ## Why doesn't KeyFinder use the [Camelot codes](http://www.harmonic-mixing.com/Images/camelotHarmonicMixing.jpg)?
