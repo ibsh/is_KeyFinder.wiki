@@ -1,5 +1,14 @@
 # FAQ
 
+## KeyFinder crashed! What do I do?
+Either raise an issue here, or send me an email, but make sure it's detailed, or expect me to treat it with little patience. If I can't understand your message, and can't recreate your problem, I can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
+
+* Tell me the KeyFinder version number. You can get it from the About screen.
+* Tell me which OS and version you're using.
+* Are there any error messages? Does the application close down? Does the OS show any messages? If you can't describe something, how about a couple of screen shots?
+* If you do the same operation multiple times, does it always fail in the same way, or on the same file?
+* And finally a quote, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
+
 ## Why doesn't KeyFinder write to my files during analysis?
 If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.9) and check the relevant box.
 Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
@@ -10,10 +19,8 @@ Because they're the intellectual property of Mixed In Key. KeyFinder allows you 
 ## Why won't KeyFinder write to the Key tag in my MP4 files (or "why does the Key Tag column say N/A")?
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
 
-## Why does the Windows version crash?
-Because it's quite new and ibsh isn't sure what he's doing yet. It will get better, especially if you help out! In particular, contact me with detailed bug reports telling me how to recreate any issues. You may be missing some important libraries:
-
-* **Missing MSVCR100.dll**: You're missing run-times for Microsoft Visual C++ 2010, which you should be able to download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
+## The Windows versions says it's missing MSVCR100.dll. What do I do?
+You're missing run-times for Microsoft Visual C++ 2010. Try running the redist.exe from the KeyFinder zip file, or you can download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
 
 ## Can I use KeyFinder on the command line?
 Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
