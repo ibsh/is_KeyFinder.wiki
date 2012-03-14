@@ -1,7 +1,7 @@
 # FAQ
 
 ## KeyFinder crashed! What do I do?
-You know when you're DJing, and the dancefloor's packed and good times are all about, and one person comes up and asks, with a totally straight face, "won't you play something good"?
+You know when you're DJing, and the dancefloor's packed and good times are all about, and that one guy comes up and asks, with a totally straight face, "won't you play something good"?
 
 Receiving this question can feel a little like that. Of course you want everyone to have a great night, and of course I want to find bugs in KeyFinder and fix them, but the way in which the question is asked often provokes one reaction above all others. It is commonly abbreviated WTF.
 
