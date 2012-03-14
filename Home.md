@@ -1,7 +1,8 @@
 # FAQ
 
 ## KeyFinder crashed! What do I do?
-Either raise an issue here, or send me an email, but make sure it's detailed. If I can't understand your message, and can't recreate your problem, I can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
+You know when you're DJing, and the dancefloor's packed and good times are all about, and one drunk person comes up and says "won't you play something good"? Receiving this question can feel a little like that. Of course you want everyone to have a good night, and of course I want to find bugs in KeyFinder and fix them, but the way in which the question is asked often provokes one reaction above all others: "what the fuck?".
+So, if you're having trouble with KeyFinder, either raise an issue here on github, or send me an email, but make sure it's detailed. If I can't understand your message, and can't **recreate your problem**, I usually can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
 
 * Tell me the KeyFinder version number. You can get it from the About screen.
 * Tell me which OS and version you're using.
