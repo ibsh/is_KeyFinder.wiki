@@ -1,7 +1,7 @@
 # FAQ
 
 ## KeyFinder crashed! What do I do?
-Either raise an issue here, or send me an email, but make sure it's detailed, or expect me to treat it with little patience. If I can't understand your message, and can't recreate your problem, I can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
+Either raise an issue here, or send me an email, but make sure it's detailed. If I can't understand your message, and can't recreate your problem, I can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
 
 * Tell me the KeyFinder version number. You can get it from the About screen.
 * Tell me which OS and version you're using.
