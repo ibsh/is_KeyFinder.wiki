@@ -5,7 +5,7 @@ You know when you're DJing, and the dancefloor's packed and good times are all a
 
 Receiving this question can feel a little like that. Of course you want everyone to have a great night, and of course I want to find bugs in KeyFinder and fix them, but the way in which the question is asked often provokes one reaction above all others. It is commonly abbreviated WTF.
 
-So, if you're having trouble with KeyFinder, either raise an issue here on github, or send me an email, but make sure it's detailed. If I can't understand your message, and can't **recreate your problem**, I usually can't fix it. So the best thing is to recreate it for yourself, and describe what it is you did.
+So, if you're having trouble with KeyFinder, either raise an issue here on github, or send me an email, but make sure it's detailed. If I can't understand your message, and can't **recreate your problem**, I usually can't fix it. So the best thing is to recreate it for yourself, and describe exactly what you did, unambiguously, step-by-step.
 
 * Tell me the KeyFinder version number. You can get it from the About screen.
 * Tell me which OS and version you're using.
