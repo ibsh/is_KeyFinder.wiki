@@ -1,6 +1,5 @@
 ***
 # FAQ
-***
 
 ## Crashes and bugs
 
