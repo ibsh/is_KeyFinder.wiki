@@ -1,5 +1,5 @@
 ***
-# KeyFinder Frequently Asked Questions
+# KeyFinder: Frequently Asked Questions
 
 ## Crashes and bugs
 
