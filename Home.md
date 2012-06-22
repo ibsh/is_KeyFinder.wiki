@@ -41,7 +41,7 @@ Don't forget that the Mac binary is buried in the .app bundle, so your command l
 ### Is KeyFinder deleting my tags?
 No, I don't think so. KeyFinder uses TagLib, which will overwrite any ID3 v2 tags with **ID3 v2.4**. Windows users may find that they can't see these tags in Explorer, because Explorer can't read anything above ID3 v2.3. You might also get issues with inconsistencies between a v1 tag and a v2 tag. As you can tell, I'm passing the buck. To you.
 
-If all this bothers you, you could try converting your tags in iTunes. And if you want to see what tags are really in your files, I recommend use [KID3](http://kid3.sourceforge.net/).
+If all this bothers you, you could try converting your tags in iTunes. And if you want to see what tags are really in your files, I recommend using [KID3](http://kid3.sourceforge.net/).
 
 ### Why won't KeyFinder write to the Key tag in my MP4 files (or "why does the Key Tag column say N/A")?
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
