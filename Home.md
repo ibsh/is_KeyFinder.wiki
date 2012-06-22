@@ -1,4 +1,5 @@
-# FAQ
+FAQ
+***
 
 ## Crashes and bugs
 
