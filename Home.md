@@ -16,7 +16,7 @@ So, if you're having trouble with KeyFinder, either raise an issue here on githu
 * If you do the same operation multiple times, does it always fail in the same way, or on the same file?
 * And finally a quote, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
 
-### I'm getting a "Memory allocation failure adding xxxx samples to audio steam of size yyyyyyyy"
+### I'm getting a "Memory allocation failure adding xxxx samples to audio stream of size yyyyyyyy"
 I don't really know what this is. It seems only to affect the 64-bit Windows build, and I don't know what I'm doing wrong. Do you have any experience with cross-platform deployment or cross-compilation? Get in touch!
 
 ### The Windows versions says it's missing MSVCR100.dll. What do I do?
