@@ -29,7 +29,7 @@ If you want this automatic behaviour, go to Preferences (or Preferences > Tags ,
 Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
 
 ### Why doesn't KeyFinder use any sharps?
-Every sharp is also a flat*. Look at a piano keyboard: the black key between C and D can be called either C# or Db, dependent on context. I just use all flats in KeyFinder because "b" looks better in more fonts than "#". It's also one less keystroke =)
+Every sharp is also a flat*. Look at a piano keyboard: the black key between C and D can be called either C# or Db, dependent on context. I just use all flats in KeyFinder because "b" looks better in more fonts than "#". It's also one keystroke fewer =)
 
 \* For the sake of simplicity, and with apologies to any music theorists.
 
