@@ -17,7 +17,7 @@ So, if you're having trouble with KeyFinder, either raise an issue here on githu
 * And finally a quote, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
 
 ### I'm getting a "Memory allocation failure adding xxxx samples to audio stream of size yyyyyyyy"
-I don't really know what this is. It seems only to affect the 64-bit Windows build, and I don't know what I'm doing wrong. Do you have any experience with cross-platform deployment or cross-compilation? Get in touch!
+I don't really know what this is. It seems only to affect the a minority of Windows users, and I've researched the hell out of it but I can't recreate it. Do you have any experience with cross-platform deployment or cross-compilation? Get in touch!
 
 ### The Windows versions says it's missing MSVCR100.dll. What do I do?
 You're missing run-times for Microsoft Visual C++ 2010. Try running the redist.exe from the KeyFinder zip file, or you can download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
@@ -27,6 +27,11 @@ You're missing run-times for Microsoft Visual C++ 2010. Try running the redist.e
 ### Why doesn't KeyFinder write to my files during analysis?
 If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.9) and check the relevant box.
 Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
+
+### Why doesn't KeyFinder use any sharps?
+Every sharp is also a flat*. Look at a piano keyboard: the black key between C and D can be called either C# or Db, dependent on context. I just use all flats in KeyFinder because "b" looks better in more fonts than "#". It's also one less keystroke =)
+
+* For the sake of simplicity, and with apologies to any music theorists.
 
 ### Why doesn't KeyFinder use the [Camelot codes](http://www.harmonic-mixing.com/Images/camelotHarmonicMixing.jpg)?
 Because they're the intellectual property of Mixed In Key. KeyFinder allows you to specify custom codes in the Preferences pane.
