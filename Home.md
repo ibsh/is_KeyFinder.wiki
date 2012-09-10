@@ -17,7 +17,7 @@ So, if you're having trouble with KeyFinder, either raise an issue here on githu
 * And finally a quote, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
 
 ### I'm getting a "Memory allocation failure adding xxxx samples to audio stream of size yyyyyyyy"
-I don't really know what this is. It seems only to affect the a minority of Windows users, and I've researched the hell out of it but I can't recreate it. Do you have any experience with cross-platform deployment or cross-compilation? Get in touch!
+I don't really know what this is. It seems only to affect the a minority of Windows users, and I've researched the hell out of it but I can't recreate it. Some users have found that disabling parallel batch jobs in the Preferences stops this from happening, though it slows things down. Anyway, I could use some help with this. Do you have any experience with cross-platform deployment or cross-compilation? Get in touch!
 
 ### The Windows versions says it's missing MSVCR100.dll. What do I do?
 You're missing run-times for Microsoft Visual C++ 2010. Try running the redist.exe from the KeyFinder zip file, or you can download from [Microsoft](http://www.microsoft.com/download/en/details.aspx?id=5555) (Credit to [Papa Midnight](http://serato.com/forum/discussion/526065#5801725)).
