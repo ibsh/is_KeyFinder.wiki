@@ -56,5 +56,7 @@ No, I don't think so. KeyFinder uses TagLib, which will overwrite any ID3 v2 tag
 
 If all this bothers you, you could try converting your tags in iTunes. And if you want to see what tags are really in your files, I recommend using [KID3](http://kid3.sourceforge.net/).
 
+Thanks to some new features in TagLib, in KF v1.18, v2.3 tags will be preserved rather than being overwritten with v2.4.
+
 ### Why won't KeyFinder write to the Key tag in my MP4 files (or "why does the Key Tag column say N/A")?
 Because your mp4 files don't have a Key tag; iTunes metadata objects don't support it. The Key tag is quite limited anyway, as it only has space for three characters. I recommend using Grouping (if you're a Serato user) or Comment (if you're a Traktor user). They are supported by more formats and are visible in iTunes.
