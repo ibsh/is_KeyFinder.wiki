@@ -4,7 +4,7 @@
 ## Crashes and bugs
 
 ### KeyFinder crashed! What do I do?
-You know when you're DJing, and the dancefloor's packed and good times are all about, and that one guy comes up and asks, with a totally straight face, "won't you play something good"?
+You know when you're DJing, and the dancefloor's packed and good times are all about, and that one guy comes up and asks, with a totally straight face, "can you play something good"?
 
 Receiving this question can feel a little like that. Of course you want everyone to have a great night, and of course I want to find bugs in KeyFinder and fix them, but the way in which the question is asked often provokes one reaction above all others. It is commonly abbreviated WTF.
 
@@ -36,11 +36,18 @@ Every sharp is also a flat*. Look at a piano keyboard: the black key between C a
 ### Why doesn't KeyFinder use the [Camelot codes](http://www.harmonic-mixing.com/Images/camelotHarmonicMixing.jpg)?
 Because they're the intellectual property of Mixed In Key. KeyFinder allows you to specify custom codes in the Preferences pane.
 
+### Can you tell me how to fill in the Camelot codes?
+Honestly, if you can't figure this out from the [circle of fifths](http://en.wikipedia.org/wiki/Circle_of_fifths), you haven't done enough reading to be mixing harmonically. Please have some respect for the people who came before you, by learning how your tools and techniques work. It's like a half-hour of research.
+If you're still feeling lazy, users on the [Serato](http://serato.com/forum/discussion/526065#5778369) and [DJTechTools](http://forum.djtechtools.com/showthread.php?t=37799&page=12&p=504305&viewfull=1#post504305) forums have posted images of how to get this done.
+
 ### Can I use KeyFinder on the command line?
 Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
 
 Don't forget that the Mac binary is buried in the .app bundle, so your command line will look something like:
 ./KeyFinder.app/Contents/MacOS/KeyFinder -f ~/Music/my_track.mp3 [-w]
+
+### Where does KeyFinder store my preferences?
+At the moment, they're in ~/Library/Preferences on the Mac and in the registry on Windows.
 
 ## Tags
 
