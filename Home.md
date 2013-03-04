@@ -37,7 +37,7 @@ Every sharp is also a flat*. Look at a piano keyboard: the black key between C a
 Because they're the intellectual property of Mixed In Key. KeyFinder allows you to specify custom codes in the Preferences pane.
 
 ### Can you tell me how to fill in the Camelot codes?
-Honestly, if you can't figure this out from the [circle of fifths](http://en.wikipedia.org/wiki/Circle_of_fifths), you haven't done enough reading to be mixing harmonically. Please have some respect for the people who came before you, by learning how your tools and techniques work. It's like a half-hour of research.
+If you can't figure this out from the [circle of fifths](http://en.wikipedia.org/wiki/Circle_of_fifths), you may not have done enough reading to be mixing harmonically. Please pay some respect to the people who came before you, by learning how your tools and techniques work. It should only take a half-hour of research.
 If you're still feeling lazy, users on the [Serato](http://serato.com/forum/discussion/526065#5778369) and [DJTechTools](http://forum.djtechtools.com/showthread.php?t=37799&page=12&p=504305&viewfull=1#post504305) forums have posted images of how to get this done.
 
 ### Can I use KeyFinder on the command line?
