@@ -1,8 +1,6 @@
 ***
 # KeyFinder: Frequently Asked Questions
 
-## Expected behaviour
-
 ### Why does KeyFinder produce the wrong key for this song? Also, why does it disagree with Mixed in Key/Traktor?
 Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, or even 85% accurate, this one included. Very few of them consider anything other than diatonic keys, for example.
 
@@ -32,8 +30,6 @@ Don't forget that the Mac binary is buried in the .app bundle, so your command l
 
 ### Where does KeyFinder store my preferences?
 At the moment, they're in ~/Library/Preferences on the Mac and in the registry on Windows.
-
-## Crashes and bugs
 
 ### KeyFinder crashed! What do I do?
 You know when you're DJing, and the dancefloor's packed and good times are all about, and that one guy comes up and asks, with a totally straight face, "can you play something good"?
