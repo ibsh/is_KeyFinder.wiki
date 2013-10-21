@@ -11,7 +11,7 @@ If you want this automatic behaviour, go to Preferences (or Preferences > Tags ,
 Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
 
 ### Why aren't my keys showing up in Serato/Traktor/iTunes/whatever?
-You've got to make sure KF is writing to tags (see above), and that those tags are of a kind that your software reads. Then hit "rescan id3 tags" in Serato, or "check consistency" in Traktor, or "Get Info" in iTunes, or something similar.
+You've got to make sure KF is writing to tags (see above), and that those tags are of a kind that your software reads (bear in mind that support for the actual "Key" tag is pretty limited). Then hit "rescan id3 tags" in Serato, or "check consistency" in Traktor, or "Get Info" in iTunes, or something similar.
 
 ### Why doesn't KeyFinder use any sharps?
 Every sharp is also a flat*. Look at a piano keyboard: the black key between C and D can be called either C# or Db, dependent on context. I just use all flats in KeyFinder because "b" looks better in more fonts than "#". It's also one keystroke fewer =)
