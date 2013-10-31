@@ -1,8 +1,8 @@
 ***
 # KeyFinder: Frequently Asked Questions
 
-### Why does KeyFinder produce the wrong key for this song? Also, why does it disagree with Mixed in Key/Traktor?
-Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, or even 85% accurate, this one included. Very few of them consider anything other than diatonic keys, for example.
+### Why does KeyFinder produce the wrong key for this song? Also, why does it disagree with Mixed in Key/Traktor/Beatport?
+Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, or even 85% accurate, this one included. Very few of them consider anything other than diatonic keys, for example. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though I don't know which one.
 
 However, all that being said, make sure you didn't change anything in KeyFinder's advanced preferences. They really are advanced, and you shouldn't screw with them unless you understand them. They will *significantly* affect the app's accuracy, and probably not for the better.
 
