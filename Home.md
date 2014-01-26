@@ -33,6 +33,9 @@ Don't forget that the Mac binary is buried in the .app bundle, so your command l
 ### Where does KeyFinder store my preferences?
 At the moment, they're in ~/Library/Preferences on the Mac and in the registry on Windows.
 
+### Where does KeyFinder store its log file?
+It's called KeyFinder.log, and it's in ~/Library/Logs on the Mac and in the executable's directory on Windows.
+
 ### KeyFinder crashed! What do I do?
 You know when you're DJing, and the dancefloor's packed and good times are all about, and that one guy comes up and asks, with a totally straight face, "can you play something good"?
 
