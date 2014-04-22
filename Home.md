@@ -30,6 +30,24 @@ Sort of. Call the executable with the command line arguments **-f filepath** to 
 Don't forget that the Mac binary is buried in the .app bundle, so your command line will look something like:
 ./KeyFinder.app/Contents/MacOS/KeyFinder -f ~/Music/my_track.mp3 [-w]
 
+### Can I run KeyFinder on Linux?
+Probably. One user suggested that the following works for Ubuntu 13.10, but I can't verify it:
+
+    sudo apt-get install qt5-qmake qt5-default libqt5xmlpatterns5-dev libboost-all-dev libfftw3-dev libavutil-dev libavcodec-dev libavformat-dev libtaglib-ocaml-dev
+    git clone https://github.com/ibsh/is_KeyFinder.git
+    cd is_KeyFinder/
+    git clone https://github.com/ibsh/libKeyFinder.git
+    mv libKeyFinder/ keyfinder
+    cd keyfinder
+    qmake
+    make
+    sudo make install
+    cd ..
+    qmake
+    make
+    sudo make install
+    KeyFinder
+
 ### Where does KeyFinder store my preferences?
 At the moment, they're in ~/Library/Preferences on the Mac and in the registry on Windows.
 
