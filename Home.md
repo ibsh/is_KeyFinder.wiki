@@ -24,9 +24,6 @@ Because they're the intellectual property of Mixed In Key. KeyFinder allows you 
 If you can't figure this out from the [circle of fifths](http://en.wikipedia.org/wiki/Circle_of_fifths), you may not have done enough reading to be mixing harmonically. Please pay some respect to the people who came before you, by learning how your tools and techniques work. It should only take a half-hour of research.
 If you're still feeling lazy, users on the [Serato](http://serato.com/forum/discussion/526065#5778369) and [DJTechTools](http://forum.djtechtools.com/showthread.php?t=37799&page=12&p=504305&viewfull=1#post504305) forums have posted images of how to get this done.
 
-### I just installed iTunes 12 (and/or Yosemite). Why does KeyFinder now say "N/A" in all the metadata fields?
-iTunes has done something weird with their library file. Most of the file paths in my library are in the format "file://localhost/Users/username/...", but the newer ones are "file:///Users/username/...". This feels like a bug to me but I may put a hack in for it.
-
 ### Can I use KeyFinder on the command line?
 Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
 
