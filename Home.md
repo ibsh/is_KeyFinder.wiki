@@ -1,7 +1,7 @@
 # KeyFinder: Frequently Asked Questions
 
-### Can I email you for support?
-Please don't email me requesting support for KeyFinder if you're not on a Mac. I don't have the time to build, release or support the app for Linux or Windows. I still have a few old versions of the Windows app on the website but I cannot support them.
+### Can you help me with KeyFinder on Windows/Linux?
+**Please don't email me requesting support for KeyFinder if you're not on a Mac. I don't have the time to build, release or support the app for Linux or Windows. I still have a few old versions of the Windows app on the website but I cannot support them.**
 
 ### Why does KeyFinder produce the wrong key for this song / why does it disagree with Mixed in Key/Traktor/Beatport?
 Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, this one included. Very few of them consider anything other than diatonic keys, for example. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though I don't know which one.
