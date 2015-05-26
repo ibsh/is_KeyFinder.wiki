@@ -1,9 +1,10 @@
 # KeyFinder: Frequently Asked Questions
 
-### Why does KeyFinder produce the wrong key for this song / why does it disagree with Mixed in Key/Traktor/Beatport?
-Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, or even 85% accurate, this one included. Very few of them consider anything other than diatonic keys, for example. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though I don't know which one.
+### Can I email you for support?
+Please don't email me requesting support for KeyFinder if you're not on a Mac. I don't have the time to build, release or support the app for Linux or Windows. I still have a few old versions of the Windows app on the website but I cannot support them.
 
-However, all that being said, make sure you didn't change anything in KeyFinder's advanced preferences. They really are advanced, and you shouldn't screw with them unless you understand them. They will *significantly* affect the app's accuracy, and probably not for the better.
+### Why does KeyFinder produce the wrong key for this song / why does it disagree with Mixed in Key/Traktor/Beatport?
+Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, this one included. Very few of them consider anything other than diatonic keys, for example. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though I don't know which one.
 
 ### Why doesn't KeyFinder write to my files during analysis?
 If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.9) and check the relevant box.
@@ -31,7 +32,7 @@ Don't forget that the Mac binary is buried in the .app bundle, so your command l
 ./KeyFinder.app/Contents/MacOS/KeyFinder -f ~/Music/my_track.mp3 [-w]
 
 ### Can I run KeyFinder on Linux?
-Probably. One user suggested that the following works for Ubuntu 13.10, but I can't verify it:
+Probably. One user suggested that the following works for Ubuntu 13.10, but I can't verify it or support it:
 
     sudo apt-get install qt5-qmake qt5-default libqt5xmlpatterns5-dev libboost-all-dev libfftw3-dev libavutil-dev libavcodec-dev libavformat-dev libtaglib-ocaml-dev
     git clone https://github.com/ibsh/is_KeyFinder.git
@@ -62,7 +63,7 @@ Receiving this question can feel a little like that. Of course you want everyone
 So, if you're having trouble with KeyFinder, either raise an issue here on github, or send me an email, but make sure it's detailed. If I can't understand your message, and can't **recreate your problem**, I usually can't fix it. So the best thing is to recreate it for yourself, and describe exactly what you did, unambiguously, step-by-step.
 
 * Tell me the KeyFinder version number. You can get it from the About screen.
-* Tell me which OS and version you're using.
+* Tell me which version of OSX you're using: if you're running Windows or Linux, please don't email me; I cannot help.
 * Are there any error messages? Does the application close down? Does the OS show any messages? If you can't describe something, how about a couple of screen shots?
 * If you do the same operation multiple times, does it always fail in the same way, or on the same file?
 * Most importantly, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
