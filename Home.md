@@ -4,6 +4,10 @@
 
 No. I no longer have the resources or knowledge to build and release for Windows. All the code is still cross-platform and publicly available, so if the community wants to find someone with the skills and the time, I can certainly help him or her out with what I've learned, if that helps get you all back on track. But for now, there are no plans in that direction.
 
+### Fine, but running an old version on Windows still tells me that new versions are available.
+
+Yeah, sorry about that. I suggest using Windows Firewall or similar to stop KeyFinder calling out to the web. This should stop the new version notification without otherwise affecting the app.
+
 ### Can you help me with KeyFinder on Windows/Linux?
 Please don't email me requesting support for KeyFinder if you're not on a Mac. I don't have the time to build, release or support the app for Linux or Windows. I still have a few old versions of the Windows app on the website but I cannot support them.
 
