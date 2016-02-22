@@ -9,14 +9,14 @@ No. I no longer have the resources or knowledge to build and release for Windows
 Yeah, sorry about that. I suggest using Windows Firewall or similar to stop KeyFinder calling out to the web. This should stop the new version notification without otherwise affecting the app.
 
 ### Can you help me with KeyFinder on Windows/Linux?
-Please don't email me requesting support for KeyFinder if you're not on a Mac. I don't have the time to build, release or support the app for Linux or Windows. I still have a few old versions of the Windows app on the website but I cannot support them.
+Nope. Please don't email me requesting support for KeyFinder if you're not on a Mac.
 
 ### Why does KeyFinder produce the wrong key for this song / why does it disagree with Mixed in Key/Traktor/Beatport?
-Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians disagree very loudly over whether a particular tune was in C major or A minor. Moreover, none of the key estimation algorithms out there are perfect, this one included. Very few of them consider anything other than diatonic keys, for example. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though I don't know which one.
+Music is not an exact science. Not every song in the world has one true key, and I've seen talented musicians and musical theorists disagree very loudly over whether a particular tune was major or minor, not to mention all of the modal and esoteric scales that none of the currently available software detects. Moreover, none of the key estimation algorithms out there are perfect, this one included. Many assume that Beatport get their key information from the artist/label: they don't. They use another fallible piece of software, though they don't publicise which one.
 
 ### Why doesn't KeyFinder write to my files during analysis?
 If you want this automatic behaviour, go to Preferences (or Preferences > Tags , prior to v1.9) and check the relevant box.
-Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags.
+Alternatively, once you've run a batch job, select all the files you want to write to and then right-click > Write key to tags or hit Cmd+T.
 
 ### Why aren't my keys showing up in Serato/Traktor/iTunes/whatever?
 You've got to make sure KF is writing to tags (see above), and that those tags are of a kind that your software reads (bear in mind that support for the actual "Key" tag is pretty limited). Then hit "rescan id3 tags" in Serato, or "check consistency" in Traktor, or "Get Info" in iTunes, or something similar.
@@ -58,7 +58,7 @@ Probably. One user suggested that the following works for Ubuntu 13.10, but I ca
     KeyFinder
 
 ### Where does KeyFinder store my preferences?
-At the moment, they're in ~/Library/Preferences on the Mac and in the registry on Windows.
+In ~/Library/Preferences on the Mac and in the registry on Windows.
 
 ### Where does KeyFinder store its log file?
 It's called KeyFinder.log, and it's in ~/Library/Logs on the Mac and in the executable's directory on Windows.
