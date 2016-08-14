@@ -34,7 +34,10 @@ If you can't figure this out from the [circle of fifths](http://en.wikipedia.org
 If you're still feeling lazy, users on the [Serato](http://serato.com/forum/discussion/526065#5778369) and [DJTechTools](http://forum.djtechtools.com/showthread.php?t=37799&page=12&p=504305&viewfull=1#post504305) forums have posted images of how to get this done.
 
 ### Can I use KeyFinder on the command line?
-Sort of. Call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
+
+Check out [EvanPurkhiser's](https://github.com/EvanPurkhiser) [keyfinder-cli](https://github.com/EvanPurkhiser/keyfinder-cli).
+
+Otherwise, call the executable with the command line arguments **-f filepath** to have the key estimate printed to stdout (and/or any errors to stderr). If you also use the switch **-w** it will try and write to tags. Preferences from the GUI are used to determine the exact operation of the CLI.
 
 Don't forget that the Mac binary is buried in the .app bundle, so your command line will look something like:
 ./KeyFinder.app/Contents/MacOS/KeyFinder -f ~/Music/my_track.mp3 [-w]
