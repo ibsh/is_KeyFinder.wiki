@@ -78,4 +78,3 @@ So, if you're having trouble with KeyFinder, either raise an issue here on githu
 * Are there any error messages? Does the application close down? Does the OS show any messages? If you can't describe something, how about a couple of screen shots?
 * If you do the same operation multiple times, does it always fail in the same way, or on the same file?
 * Most importantly, from [a very good article on this subject](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html): _Above all, be precise. Programmers like precision_.
-* Finally, and with apologies, if you're on Windows, I probably can't help out that much. I don't really use it. You could try deleting the KeyFinder entries from the registry in the case of a crash.
